@@ -1,6 +1,6 @@
 # Hi, I'm Ahsan Mairaj 👋
 
-### Senior Full Stack Developer | ColdFusion | PHP | .NET | Python | React | Angular
+### Senior Full Stack Developer | PHP, ColdFusion, .NET, Python, Node.js, React, Next.js & Angular
 
 I'm a Full Stack Developer with **10+ years of professional experience** building scalable web applications, enterprise software, business automation systems, and custom solutions.
 
